@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{new Typed("#typed-element",{strings:["Larry Daniels","Developer","Designer"],typeSpeed:80,backSpeed:80,backDelay:100,loop:!0,showCursor:!0})});

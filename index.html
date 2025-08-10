@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Larry Daniels — UI/UX designer & front-end developer crafting responsive websites, branding, and pixel-perfect interfaces. View portfolio & start your project.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"><!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/css-animation.css">
+    <link rel="preload" as="image" href="path/to/image.webp">
+    <link rel="stylesheet" href="css/style.min.css">
+    <link rel="stylesheet" href="css/media.min.css">
+    <link rel="shortcut icon" href="imgs/favicon.ico" type="image/x-icon">
+    <title>Daniels</title>
+</head>
+<body>
+    <nav class="navbar w-100 navbar-expand-md" id="navBar">
+        <div class="container">
+            <a class="navbar-brand text-uppercase" href="#">Daniels</a>
+            <button class="navbar-toggler" aria-labelledby="search-label" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto d-flex justify-content-center align-items-center">
+                    <li class="nav-item mx-md-3 mx-lg-2 mx-xl-3 pt-3">
+                        <a class="nav-link pt-2 pt-md-0 active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item mx-md-1 mx-lg-2 mx-xl-2 pt-3">
+                        <a class="nav-link pt-2 pt-md-0" href="#about">About</a>
+                    </li>
+                    <li class="nav-item mx-md-1 mx-lg-2 mx-xl-3 pt-3">
+                        <a class="nav-link pt-2 pt-md-0" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item mx-md-1 mx-lg-2 mx-xl-2 pt-3">
+                        <a class="nav-link pt-2 pt-md-0" href="#work">Works</a>
+                    </li>
+                    <li class="nav-item mx-md-1 mx-lg-2 mx-xl-3 pt-3">
+                        <a class="nav-link pt-2 pt-md-0" href="#client">Clients</a>
+                    </li>
+                    <li class="nav-item mx-md-1 mx-lg-2 mx-xl-2 pt-3">
+                        <a class="nav-link pt-2 pt-md-0" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item mx-md-2 mx-lg-2 mx-xl-3 pt-3">
+                        <a class="nav-link pt-2 pt-md-0" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main data-bs-spy="scroll" data-bs-target="#navbar" data-bs-smooth-scroll="true">
+        <header class="home-section d-flex justify-content-center align-items-center vh-100" id="home">
+            <div class="home-content">
+                <div class="content mt-5 pt-3 pt-sm-4 pt-md-1 text-center">
+                    <h1  aria-label="main title" class="h2 my-2">Hello</h1>
+                    <h2 class="h1 fw-lighter mt-32 mb-5 mt-sm-2">I Am <span class= " text-white fw-normal" id="typed-element"></span></h2>
+                </div>
+                <div class="social-icons pe-4">
+                    <ul class="d-flex justify-content-center align-items-center">
+                        <li class="rounded-circle d-flex justify-content-center align-items-center me-1"><a aria-label="Facebook" class="text-white" href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li class="rounded-circle d-flex justify-content-center align-items-center me-1"><a aria-label="Twitter" class="text-white" href="http://x.com"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li class="rounded-circle d-flex justify-content-center align-items-center me-1"><a aria-label="LinkedIn" class="text-white" href="https://www.linkedin.com/login/ar"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li class="rounded-circle d-flex justify-content-center align-items-center me-1"><a aria-label="Behance" class="text-white" href="https://www.behance.net/onboarding/hirerCreative"><i class="fa-brands fa-behance"></i></a></li>
+                        <li class="rounded-circle d-flex justify-content-center align-items-center me-1"><a aria-label="YouTube" class="text-white" href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <section class="about-section py-5" id="about">
+            <div class="container my-5">
+                <div class="row">
+                    <div class="inner animate__animated animate__zoomIn col-12 col-lg-5 mb-5 mb-lg-0">
+                        <div class="left-section d-flex align-items-center">
+                            <div class="position-relative w-auto h-auto"><div class="img"><img class="w-100 d-block" src="imgs/hero.jpg" alt="about photo"></div></div>
+                        </div>
+                    </div>
+                    <div class="inner col-12 col-lg-7 mt-5 mt-lg-0">
+                        <div class="right-section">
+                            <div class="about-content ps-1">
+                                <h3>About Me.</h3>
+                                <span class="text-uppercase">UI / UX Designer & Web Developer</span>
+                                <p class="mt-3 mb-4">I am <strong>Jerry Daniels</strong> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever It has survived not only five centuries, but also the leap into electronic but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing</p>
+                            </div>
+                            <div class="bars px-1 pt-2">
+                                <div class="progress rounded-1" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar rounded-1">
+                                        <div class="d-flex justify-content-between align-items-end align-items-end py-2">
+                                            <span class="text-capitalize">Web Design</span>
+                                            <span class="text-capitalize">95%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="progress rounded-1" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar rounded-1">
+                                        <div class="d-flex justify-content-between align-items-end align-items-end py-2">
+                                            <span class="text-capitalize">Branding</span>
+                                            <span class="text-capitalize">80%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="progress rounded-1" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar rounded-1">
+                                        <div class="d-flex justify-content-between align-items-end align-items-end py-2">
+                                            <span class="text-capitalize">Development</span>
+                                            <span class="text-capitalize">90%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btns mt-5 px-1">
+                                <button aria-label="Search" type="button">Download C.V</button>
+                                <button aria-label="Search" type="button">Contact Me</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="services-section overflow-hidden" id="services">
+            <div class="container">
+                <div class="title-section d-flex justify-content-center align-items-center my-5 pt-5 pb-4">
+                    <h3>Services.</h3>
+                </div>
+                <div class="row px-1 gx-4 gy-4">
+                    <div class="inner col-lg-4">
+                        <div class="serv-content px-4 pt-5 pb-4 bg-white rounded-2 d-flex justify-content-center align-items-center text-center flex-column animate__animated animate__bounceInLeft">
+                            <div class="icon"><i class="fa-solid fa-laptop"></i></div>
+                            <h4>Web Design</h4>
+                            <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-4">
+                        <div class="serv-content px-4 pt-5 pb-4 bg-white rounded-2 d-flex justify-content-center align-items-center text-center flex-column animate__animated animate__bounceInDown">
+                            <div class="icon"><i class="fa-solid fa-bullhorn"></i></div>
+                            <h4>Branding</h4>
+                            <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-4">
+                        <div class="serv-content px-4 pt-5 pb-4 bg-white rounded-2 d-flex justify-content-center align-items-center text-center flex-column animate__animated animate__bounceInRight">
+                            <div class="icon"><i class="fa-solid fa-umbrella"></i></div>
+                            <h4>Development</h4>
+                            <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-4">
+                        <div class="serv-content px-4 pt-5 pb-4 bg-white rounded-2 d-flex justify-content-center align-items-center text-center flex-column animate__animated animate__bounceInLeft">
+                            <div class="icon"><i class="fa-regular fa-gem"></i></div>
+                            <h4>Creative Design</h4>
+                            <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-4">
+                        <div class="serv-content px-4 pt-5 pb-4 bg-white rounded-2 d-flex justify-content-center align-items-center text-center flex-column animate__animated animate__bounceInUp">
+                            <div class="icon"><i class="fa-solid fa-tv"></i></div>
+                            <h4>Fully Responsive</h4>
+                            <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-4">
+                        <div class="serv-content px-4 pt-5 pb-4 bg-white rounded-2 d-flex justify-content-center align-items-center text-center flex-column animate__animated animate__bounceInRight">
+                            <div class="icon"><i class="fa-solid fa-camera"></i></div>
+                            <h4>Retina Ready</h4>
+                            <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="work-section py-5 my-5 overflow-hidden" id="work">
+            <div class="container">
+                <div class="title-section d-flex justify-content-center align-items-center my-5 pt-5 pb-3">
+                    <h3>Portfolio.</h3>
+                </div>
+                <ul class="nav nav-pills mb-3 d-flex justify-content-center align-items-center" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">All</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-brand-tab" data-bs-toggle="pill" data-bs-target="#pills-brand" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Brand</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-design-tab" data-bs-toggle="pill" data-bs-target="#pills-design" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Design</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-graphic-tab" data-bs-toggle="pill" data-bs-target="#pills-graphic" type="button" role="tab" aria-controls="pills-graphic" aria-selected="false">Graphic</button>
+                </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                        <div class="projects pt-3">
+                            <div class="row g-4">
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/1.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/2.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/3.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/4.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/5.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/6.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-brand" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                        <div class="projects pt-3">
+                            <div class="row g-4">
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/4.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/6.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-design" role="tabpanel" aria-labelledby="pills-design-tab" tabindex="0">
+                        <div class="projects pt-3">
+                            <div class="row g-4">
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/2.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/5.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-graphic" role="tabpanel" aria-labelledby="pills-graphic-tab" tabindex="0">
+                        <div class="projects pt-3">
+                            <div class="row g-4">
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/1.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__zoomIn col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/3.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner animate__animated animate__bounceInLeft col-md-6 col-lg-4">
+                                    <div class="project position-relative overflow-hidden p-1">
+                                        <div class="img"><img class="w-100 d-block" src="imgs/portfolio/5.jpg" alt="project photo"></div>
+                                        <div class="layer m-2 position-absolute d-flex justify-content-center align-items-center flex-column">
+                                            <h5>WEB DESIGN</h5>
+                                            <div class="btns">
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-link"></i></button>
+                                                <button aria-labelledby="search-label" type="button"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="client-section" id="client">
+            <div class="container d-flex justify-content-center align-items-center flex-column">
+                <div class="title-section d-flex justify-content-center align-items-center my-5 pt-5 pb-4">
+                    <h3>Testimonials.</h3>
+                </div>
+                <div id="carouselExampleIndicators" class="carousel slide">
+                    <div class="carousel-inner mb-4">
+                        <div class="carousel-item active text-center">
+                            <div class="img d-flex justify-content-center align-items rounded-circle overflow-hidden mx-auto rounded-circle">
+                                <img class="d-block w-100" src="imgs/1_New1.jpg" alt="photo">
+                            </div>
+                            <div class="text-content mx-auto">
+                                <p class="my-3">
+                                    Lorem Ipsum has been the industry's standard dummy text ever
+                                    since the when an unknown printer took a galley of type and
+                                    scrambled it to make a type specimen book.
+                                </p>
+                                <h4 class="fw-semibold text-uppercase">Alex Smith</h4>
+                                <span>Envato Customer</span>
+                            </div>
+                        </div>
+                        <div class="carousel-item text-center">
+                            <div class="img d-flex justify-content-center align-items rounded-circle overflow-hidden mx-auto rounded-circle">
+                                <img class="d-block w-100" src="imgs/1_New1.jpg" alt="photo">
+                            </div>
+                            <div class="text-content mx-auto">
+                                <p class="my-3">
+                                    Lorem Ipsum has been the industry's standard dummy text ever
+                                    since the when an unknown printer took a galley of type and
+                                    scrambled it to make a type specimen book.
+                                </p>
+                                <h4 class="fw-semibold text-uppercase">Alex Smith</h4>
+                                <span>Envato Customer</span>
+                            </div>
+                        </div>
+                        <div class="carousel-item text-center">
+                            <div class="img d-flex justify-content-center align-items rounded-circle overflow-hidden mx-auto rounded-circle">
+                                <img class="d-block w-100" src="imgs/1_New1.jpg" alt="photo">
+                            </div>
+                            <div class="text-content mx-auto">
+                                <p class="my-3">
+                                    Lorem Ipsum has been the industry's standard dummy text ever
+                                    since the when an unknown printer took a galley of type and
+                                    scrambled it to make a type specimen book.
+                                </p>
+                                <h4 class="fw-semibold text-uppercase">Alex Smith</h4>
+                                <span>Envato Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-indicators position-static">
+                        <button aria-labelledby="search-label" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button aria-labelledby="search-label" class="mx-2" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button aria-labelledby="search-label" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 2"></button>
+                    </div>
+                    <button aria-labelledby="search-label" class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button aria-labelledby="search-label" class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section class="analytics my-5 py-5">
+            <div class="container py-5">
+                <div class="row gy-3">
+                    <div class="inner col-lg-3 text-center d-flex justify-content-center align-items-center">
+                        <div class="info">
+                            <div class="icon"><i class="fa-solid fa-users"></i></div>
+                            <h3>850</h3>
+                            <span>Happy Customers</span>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-3 text-center d-flex justify-content-center align-items-center">
+                        <div class="info">
+                            <div class="icon"><i class="fa-solid fa-thumbs-up"></i></div>
+                            <h3>230</h3>
+                            <span>Complete Projects</span>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-3 text-center d-flex justify-content-center align-items-center">
+                        <div class="info">
+                            <div class="icon"><i class="fa-solid fa-bullhorn"></i></div>
+                            <h3>9450</h3>
+                            <span>Lines Of Code</span>
+                        </div>
+                    </div>
+                    <div class="inner col-lg-3 text-center d-flex justify-content-center align-items-center">
+                        <div class="info">
+                            <div class="icon"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+                            <h3>780</h3>
+                            <span>Files Downloaded</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="team-section py-5" id="team">
+            <div class="container">
+                <div class="title-section d-flex justify-content-center align-items-center pt-2 pb-2">
+                    <h3>Our Team.</h3>
+                </div>
+                <div class="row mt-5 pt-5 g-4">
+                    <div class="inner px-3 col-md-6 col-lg-4">
+                        <div class="member">
+                            <div class="img overflow-hidden">
+                                <img class="w-100 position-relative d-block" src="imgs/1.jpg" alt="blog photos">
+                                <div class="layer pt-4 d-flex justify-content-center align-items-center">
+                                    <ul class="icons text-center d-flex justify-content-center align-items-center">
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-facebook-f"></i></li>
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-twitter"></i></li>
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-pinterest"></i></li>
+                                        <li class="ms-2 me-5 d-flex justify-content-center align-items-center"><i class="fa-brands fa-linkedin-in"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="info-member text-center pt-3 pb-4">
+                                <h3 class="text-white">John Doe</h3>
+                                <h4 class="text-white">Front-End Developer</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="inner px-3 col-md-6 col-lg-4">
+                        <div class="member">
+                            <div class="img overflow-hidden">
+                                <img class="w-100 d-block" src="imgs/2.jpg" alt="blog photos">
+                                <div class="layer pt-4 d-flex justify-content-center align-items-center">
+                                    <ul class="icons text-center d-flex justify-content-center align-items-center">
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-facebook-f"></i></li>
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-twitter"></i></li>
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-pinterest"></i></li>
+                                        <li class="ms-2 me-5 d-flex justify-content-center align-items-center"><i class="fa-brands fa-linkedin-in"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="info-member text-center pt-3 pb-4">
+                                <h3 class="text-white">Dave Wood</h3>
+                                <h4 class="text-white">Back-End Developer</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="inner px-3 col-md-6 col-lg-4">
+                        <div class="member">
+                            <div class="img overflow-hidden">
+                                <img class="w-100 d-block" src="imgs/1.jpg" alt="blog photos">
+                                <div class="layer pt-4 d-flex justify-content-center align-items-center">
+                                    <ul class="icons text-center d-flex justify-content-center align-items-center">
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-facebook-f"></i></li>
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-twitter"></i></li>
+                                        <li class="mx-2 d-flex justify-content-center align-items-center"><i class="fa-brands fa-pinterest"></i></li>
+                                        <li class="ms-2 me-5 d-flex justify-content-center align-items-center"><i class="fa-brands fa-linkedin-in"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="info-member text-center pt-3 pb-4">
+                                <h3 class="text-white">Claire Chedd</h3>
+                                <h4 class="text-white">Back-End Developer</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section overflow-hidden mt-5 py-5" id="contact">
+            <div class="container py-5 px-lg-5">
+                <div class="title-section d-flex justify-content-center align-items-center pt-2 pb-5 mb-3">
+                    <h3>Contact Us.</h3>
+                </div>
+                <div class="info-contact px-md-5">
+                    <div class="row gy-5">
+                        <div class="inner col-lg-4 text-center d-flex justify-content-center align-items-center flex-column">
+                            <div class="icon"><i class="fa-solid fa-location-arrow"></i></div>
+                            <h4>Address</h4>
+                            <p>6834 Hollywood Blvd - Los Angeles CA</p>
+                        </div>
+                        <div class="inner col-lg-4 text-center d-flex justify-content-center align-items-center flex-column">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <h4>Address</h4>
+                            <p>Support@website.com</p>
+                        </div>
+                        <div class="inner col-lg-4 text-center d-flex justify-content-center align-items-center flex-column">
+                            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                            <h4>Address</h4>
+                            <p>+20 010 2517 8918</p>
+                        </div>
+                    </div>
+                </div>
+                <form action="#" class="py-5 my-4 mx-lg-3 px-lg-5">
+                    <div class="d-flex justify-content-center align-items-center flex-column flex-lg-row mb-3">
+                        <input class="mt-3 mt-lg-0 me-lg-4" type="text" placeholder="Name">
+                        <input class="mt-3 mt-lg-0" type="email" placeholder="Email">
+                    </div>
+                    <textarea name="#" id="#" placeholder="Message"></textarea>
+                    <button aria-labelledby="search-label" class="mt-3" type="button">Submit</button>
+                </form>
+            </div>
+        </section>
+        <footer class="d-flex justify-content-center align-items-center text-center"><p>Copy Right 2018 © By Daniels All Rights Reserved</p></footer>
+    </main>
+    <script src="js/index.js"></script>
+    <script src="js/typedText.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

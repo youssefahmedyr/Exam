@@ -1,0 +1,1 @@
+window.addEventListener("scroll",()=>{var l=document.getElementById("navBar");window.scrollY>650?l.classList.add("scrolled"):l.classList.remove("scrolled")});
